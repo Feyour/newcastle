@@ -11,9 +11,9 @@ export default function HistorySection() {
         <Section
             id="history"
             fullWidth
-            className="relative min-h-screen flex items-center justify-center overflow-hidden"
+            className="relative z-10 min-h-screen flex items-center justify-center overflow-hidden"
         >
-            {/* Background Image */}
+            {/* Background картинка */}
             <div className="absolute inset-0 w-full h-full">
                 <div className="relative w-full h-full max-w-[1875px] mx-auto">
                     <Image

@@ -7,11 +7,9 @@ export default function Hero() {
     return (
         <Section
             fullWidth
-            className="relative h-[200vh] flex items-center justify-center bg-dark w-full pt-1"
+            className="relative z-10 h-[200vh] flex items-center justify-center bg-dark w-full pt-1"
         >
-            {/* Внешний контейнер без overflow-hidden */}
             <div className="relative w-full h-[calc(200vh-2rem)] max-w-[1875px] mx-auto rounded-t-[100px]">
-                {/* Только картинка в overflow-hidden */}
                 <div className="relative w-full h-full rounded-t-[100px] overflow-hidden">
                     <Image
                         src="/images/hero.webp"

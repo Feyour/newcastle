@@ -47,15 +47,14 @@ function ProjectSlide({
 
     const progress = useTransform(scrollYProgress, [start, end], [0, 1]);
 
-    // Анимация для подъема карточки снизу
     const y = useTransform(progress, [0, 1], ["100%", "0%"]);
 
     return (
         <motion.div
             className="sticky top-0 h-screen w-full flex items-center justify-center"
             style={{
-                y: index === 0 ? 0 : y, // первая карточка статична, остальные выезжают
-                zIndex: index + 1, // каждая следующая выше
+                y: index === 0 ? 0 : y,
+                zIndex: index + 1,
             }}
         >
             <div className="relative w-full h-screen max-w-[1875px] mx-auto rounded-t-[100px] rounded-b-[100px] overflow-hidden">

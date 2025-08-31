@@ -44,11 +44,11 @@ export default function TeamSection() {
         <Section
             id="team"
             fullWidth
-            className="bg-black w-full shadow-none"
+            className="bg-[rgb(25,25,25)] w-full shadow-none"
         >
-            <div className="relative w-full max-w-[1875px] mx-auto bg-white shadow-none border-0">
+            <div className="relative z-10 w-full max-w-[1875px] mx-auto bg-white shadow-none border-0">
                 <Container className="py-20 md:py-24">
-                    {/* Минималистичный список команды */}
+                    {/* список команды */}
                     <div className="space-y-0">
                         {team.map((member, index) => (
                             <div key={index}>
